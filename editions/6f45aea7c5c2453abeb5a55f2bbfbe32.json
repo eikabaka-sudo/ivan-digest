@@ -1,0 +1,86 @@
+{
+  "edition": "6f45aea7c5c2453abeb5a55f2bbfbe32",
+  "date": "2026-12-14",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Microsoft восстановила Azure Storage после сбоя, длившегося около 11 часов",
+      "summary": "в нескольких регионах пострадали виртуальные машины и базы данных, признаков кибератаки не нашли.",
+      "url": "https://www.digitbin.com/azure-storage-outage-host-agent/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "SemiAnalysis подтвердила, что лимит GPT-6.3 Astra в ChatGPT Pro вырос втрое",
+      "summary": "по её замерам, месячный объём запросов эквивалентен примерно 10,5 тыс. долларов по расценкам программного доступа.",
+      "url": "https://ai-tracker.rootstudio.io/news/2026-12-13-semianalysis-gpt-6-3-astra-3x-measured",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Meta с 14 декабря ограничивает доступ сторонних ИИ-помощников к WhatsApp",
+      "summary": "Instinct сообщил, что останется в мессенджере только в Европе, Бразилии и Турции.",
+      "url": "https://aiexplorershub.com/2026-12-13/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "В предварительной версии Codex 0.178.0-alpha.5 сохраняются права доступа и рабочие папки",
+      "summary": "при возобновлении и ответвлении сеансов.",
+      "url": "https://pnx-ai-digest.vercel.app/",
+      "category": "ИИ-агенты и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Promptfoo 0.128.0 сменил интерфейс OpenAI по умолчанию для генерации текста",
+      "summary": "а пакет для интеграции с OpenCode теперь нужно устанавливать отдельно.",
+      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
+      "category": "ИИ-агенты и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "В независимом тесте Exa 3.1 указание цели поиска сократило число запросов агентов с 1,68 до 1,44 на вопрос",
+      "summary": "без потери точности в 224 прогонах.",
+      "url": "https://news.sulat.com/2026/12/13/exa-search-update/",
+      "category": "ИИ-агенты и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Origin Energy отключила сервис оплаты бытовых счетов 1Bill после обнаружения постороннего доступа",
+      "summary": "какие данные затронуты, пока неизвестно.",
+      "url": "https://hard.fyi/live/2026-12-14/",
+      "category": "Кибербезопасность и разработка ИИ",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Глава Anthropic Дарио Амодеи оценил, что полгода назад ИИ уже ускорял разработку следующих моделей компании на 20–30%",
+      "summary": "это его приблизительная оценка.",
+      "url": "https://news.sulat.com/2026/12/14/amodei-60-minutes/",
+      "category": "Кибербезопасность и разработка ИИ",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "HappyWan от Alibaba заняла первое место в рейтинге Artificial Analysis по созданию видео без звука и второе — со звуком",
+      "summary": "по итогам слепого сравнения роликов.",
+      "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+      "category": "Видео и транспорт",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Rivian готовит ранний доступ к системе, которая ведёт машину до заданного адреса под надзором водителя",
+      "summary": "журналист TechCrunch проверил её в получасовой поездке.",
+      "url": "https://www.techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "category": "Видео и транспорт",
+      "top": false
+    }
+  ]
+}
