@@ -1,0 +1,86 @@
+{
+  "edition": "ad45bffd16b747d19462463204bc759e",
+  "date": "2026-12-15",
+  "items": [
+    {
+      "id": "N1",
+      "title": "OpenAI начала объединять лимиты ChatGPT и Codex",
+      "summary": "на тарифах Plus, Pro и Business; обычные текстовые чаты в режиме Instant не расходуют общий лимит.",
+      "url": "https://theairankings.com/daily/2026-12-15/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "ChatGPT научился управлять Mac голосом",
+      "summary": "Skydive видит экран в реальном времени, нажимает кнопки и вводит текст по команде.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "ИИ-агенты улучшили известные результаты в 30 из 41 открытой задачи по физике",
+      "summary": "по данным ещё не прошедшего рецензирование исследования; улучшения проверялись программно.",
+      "url": "https://scienceunderway.com/articles/gpt-6-2-and-claude-agents-push-past-known-results-on-open-physics-problems",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Google запустила бесплатного агента Gemini в четырёх странах",
+      "summary": "он сверяет почту и календарь, предупреждает о накладках и выполняет поручения в фоне.",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "category": "ИИ-агенты и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "DeepSeek обновила V4.1 Flash",
+      "summary": "модель может управлять приложениями и вызывать несколько инструментов одновременно, а цена программного доступа не изменилась.",
+      "url": "https://ai-tracker.rootstudio.io/news/2026-12-14-deepseek-v4-1-flash-1214",
+      "category": "ИИ-агенты и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "Агентам Devin теперь можно задать измеримую цель и бюджет",
+      "summary": "по данным Cognition, один из них сократил медианное время сборки с 13 до 4 минут.",
+      "url": "https://news.sulat.com/2026/12/15/devin-outcomes/",
+      "category": "ИИ-агенты и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Claude Code 2.1.347 позволяет вручную одобрить действие, которое заблокировал автоматический режим",
+      "summary": "— разово или на постоянной основе.",
+      "url": "https://diffharness.com/changes",
+      "category": "ИИ-агенты и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Атакующие используют критическую уязвимость открытых серверов разработки Vite для кражи ключей доступа",
+      "summary": "если сервер был доступен извне, стоит обновить Vite и заменить потенциально скомпрометированные ключи.",
+      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "Лаборатория Беркли сообщила, что агент Osprey ускорил измерения на ускорителях частиц в 100 раз",
+      "summary": "в испытаниях проекта Genesis Mission.",
+      "url": "https://newscenter.lbl.gov/2026/12/14/berkeley-lab-delivers-genesis-mission-results-in-its-first-year/",
+      "category": "Наука и вычислительная техника",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Стартап Kara привлёк 8,2 млн долларов на охлаждение чипов искусственными алмазами",
+      "summary": "компания уже поставляет образцы, но пока не опубликовала собственные замеры.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "category": "Наука и вычислительная техника",
+      "top": false
+    }
+  ]
+}
