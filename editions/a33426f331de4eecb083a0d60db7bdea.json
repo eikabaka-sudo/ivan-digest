@@ -1,0 +1,86 @@
+{
+  "edition": "a33426f331de4eecb083a0d60db7bdea",
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Google открыла доступ к Gemini Live Duplex 1 через программный интерфейс",
+      "summary": "модель одновременно слушает, говорит и следит за видео или экраном.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "Подтверждены атаки на FortiWeb через критическую уязвимость CVE-2026-142383",
+      "summary": "нужно не только обновить систему, но и проверить, не появились ли посторонние учётные записи администраторов.",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Независимая проверка подтвердила формальное доказательство гипотезы Била от OpenAI в Lean 4",
+      "summary": "но не проверяла сопроводительную статью, где использован другой ход доказательства.",
+      "url": "https://aixiv.online/abs/2612.05593",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Представлен Arden — открытый агент для Mac и iPhone",
+      "summary": "который хранит память локально в Markdown и запускает задачи по расписанию или по событиям почты и календаря.",
+      "url": "https://news.ycombinator.com/item?id=50927116",
+      "category": "ИИ-агенты и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "GitHub Copilot CLI 1.0.128 добавил переносимые навыки и обработчики событий",
+      "summary": "а с GPT-6.3 Astra теперь можно прикладывать аудиозаписи к запросам.",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128",
+      "category": "ИИ-агенты и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "В Claude Enterprise стали общедоступны туннели MCP",
+      "summary": "для подключения к внутренним серверам без открытия входящих портов.",
+      "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+      "category": "ИИ-агенты и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Anthropic и Arm расширили экспериментальный стандарт управления оборудованием",
+      "summary": "агенты могут координировать роботов и камеры разных производителей в одной сети.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "category": "Робототехника и вычислительная инфраструктура",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "STMicroelectronics представила ST Lumiere",
+      "summary": "платформу для оптической передачи данных между чипами, серверами и стойками в центрах обработки данных.",
+      "url": "https://www.st.com/content/st_com/en/about/innovation-and-technology/st-lumiere.html",
+      "category": "Робототехника и вычислительная инфраструктура",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "Бывшие исследователи OpenAI и Anthropic заявили под присягой",
+      "summary": "что компании смягчали требования к безопасности или приукрашивали результаты проверок; суд эти утверждения ещё не подтвердил.",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "category": "Безопасность ИИ и стартапы",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Cyera привлекла 1 млрд долларов при оценке в 20 млрд",
+      "summary": "её платформа проверяет в реальном времени, какие действия ИИ-агенты могут выполнять с корпоративными данными.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "category": "Безопасность ИИ и стартапы",
+      "top": false
+    }
+  ]
+}
