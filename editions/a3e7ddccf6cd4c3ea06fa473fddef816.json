@@ -1,0 +1,86 @@
+{
+  "edition": "a3e7ddccf6cd4c3ea06fa473fddef816",
+  "date": "2026-12-18",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Redis сообщила о взломе инфраструктуры выпуска пакетов",
+      "summary": "похищены резервные копии 26 клиентских баз, ключ подписи заменён, признаков подмены пакетов пока не обнаружено.",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "Claude научился запускать задачи голосом",
+      "summary": "можно поручить ему обновить таблицу или собрать презентацию и продолжать разговор, пока он работает.",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Mistral выпустила Nano и Flash 5 с открытыми весами",
+      "summary": "по данным компании, Nano запускается на одной NVIDIA H100, а Flash 5 ориентирована на сложные задачи агентов.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Lovable добавил создание приложений для iOS и Android",
+      "summary": "их можно собрать по текстовому описанию, проверить на телефоне и подготовить к публикации в магазинах.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "GitHub Copilot переносит личные настройки в облако",
+      "summary": "навыки, агенты и инструкции из репозитория настроек доступны в облачных сеансах разных проектов.",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "Thinking Machines открыла пробный доступ к Inkling Interaction в США",
+      "summary": "модель слушает и говорит одновременно, воспринимает видео и передаёт сложные задачи фоновым агентам.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "category": "Голосовые модели",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Mercor подтвердила, что часть клиентов приостановила проекты после инцидента безопасности",
+      "summary": "поставщик данных для обучения ИИ не уточнил, были ли скомпрометированы данные.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Google выпустила EmbeddingGemma для биомедицины",
+      "summary": "модель позволяет искать по медицинским снимкам и клиническим записям без отправки данных в облако.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "category": "Медицина, робототехника и микроэлектроника",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "PEAR-Go сократил расход токенов при управлении роботами на 80% в испытании RoboLab",
+      "summary": "по данным препринта, доля успешно выполненных заданий выросла с 20,4% до 26,8%.",
+      "url": "https://mlq.ai/news/pear-go-cuts-robot-agent-training-and-inference-token-costs-by-80/",
+      "category": "Медицина, робототехника и микроэлектроника",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Роботизированная установка изготовила 720 однослойных полупроводниковых устройств",
+      "summary": "в лабораторном испытании доля годных устройств превысила 95%.",
+      "url": "https://www.nature.com/articles/s41928-026-01747-5",
+      "category": "Медицина, робототехника и микроэлектроника",
+      "top": false
+    }
+  ]
+}
