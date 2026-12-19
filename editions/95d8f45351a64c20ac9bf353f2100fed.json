@@ -1,0 +1,86 @@
+{
+  "edition": "95d8f45351a64c20ac9bf353f2100fed",
+  "date": "2026-12-19",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Google выпустила Gemini Helium для параллельной работы агентов",
+      "summary": "модель уже доступна через программный интерфейс и, по тестам Google, достигает уровня Gemini Hydrogen в тесте интеллекта, генерируя на 40% меньше токенов.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "ChatGPT научился смотреть видео во время разговора",
+      "summary": "GPT-Live-1.2 одновременно слушает, отвечает и видит изображение с камеры или экрана телефона; модель доступна и разработчикам.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "AdvancedMD отключила облачную медицинскую платформу из-за угрозы безопасности",
+      "summary": "сервисом пользуются около 65 тысяч специалистов в США; компания пока не подтвердила утечку данных.",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Skydive вышел на Windows",
+      "summary": "подписчики ChatGPT Plus и Business Standard в поддерживаемых регионах могут до 2 января попробовать голосовое управление компьютером без доплаты: до часа в неделю.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Meta выпустила Muse Glimmer 1.5 с открытыми весами",
+      "summary": "модель для программирования можно запускать без облака на Mac с чипом M4 или M5 и 32 ГБ памяти.",
+      "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "В Claude Code 2.1.353 навыки с серверов MCP стали общедоступны",
+      "summary": "обновление также исправляет ошибки, из-за которых агент мог перезаписать ручные правки.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "OpenAI проверила, замечают ли исследователи решения Codex",
+      "summary": "на вопросы о самых важных действиях агента сотрудники правильно ответили лишь в 51% случаев, когда брались ответить.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Языковая модель на нейроморфных чипах Intel показала около 100 токенов в секунду при 2,5 Вт",
+      "summary": "такой результат исследователи получили на экспериментальной системе Loihi 2.",
+      "url": "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/",
+      "category": "Наука, вычислительная техника и робототехника",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "Новый метод обучения уменьшил деградацию нейросетей на синтетических данных",
+      "summary": "в экспериментах удержание сети вблизи критического режима помогало ей сохранять качество.",
+      "url": "https://www.nature.com/articles/s41467-026-79645-9",
+      "category": "Наука, вычислительная техника и робототехника",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "LionsBot привлекла 84,4 млн долларов на роботов для уборки",
+      "summary": "стартап уже развернул более 8 тысяч машин в 40 странах и планирует расширить линейку.",
+      "url": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/",
+      "category": "Наука, вычислительная техника и робототехника",
+      "top": false
+    }
+  ]
+}
