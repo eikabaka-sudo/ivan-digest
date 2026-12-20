@@ -1,0 +1,70 @@
+{
+  "edition": "20c7032d94e34f8d80c8434cf11945dd",
+  "date": "2026-12-20",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Под видом исправлений для Codex и Claude Code на GitHub распространяют вредоносные программы",
+      "summary": "не запускайте команды из комментариев к отчётам об ошибках, даже если они точно описывают вашу проблему.",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "OpenCode 2.6.5 перестал завершать задачу после пустого ответа модели",
+      "summary": "обновление также позволяет переназначить клавиши отправки запроса и переноса строки.",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "ИИ подобрал способы получения наноматериалов",
+      "summary": "в лаборатории 29 из 40 лучших предложенных вариантов дали материал со всеми заданными характеристиками.",
+      "url": "https://www.nature.com/articles/s41598-026-83884-7",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Следующая версия Claude Opus ограничит исследования по предварительному обучению языковых моделей",
+      "summary": "Anthropic обещает предупреждать о блокировке и предлагать переход на более старую модель.",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Pydantic AI 2.83.0 добавил запуск агентов через Claude Code",
+      "summary": "в той же версии появилась пакетная расшифровка аудио.",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "В Qwen Code 0.30.8 не запускается управляемый режим",
+      "summary": "разработчики не опубликовали необходимый компонент и до исправления предлагают остаться на версии 0.30.6.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Взлом магазина Konami мог затронуть до 2,24 млн регистрационных записей",
+      "summary": "под угрозой контактные данные и история покупок; пароли и данные банковских карт, по заявлению компании, не пострадали.",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Умная коляска дала сопровождающим больше ощущения контроля",
+      "summary": "в небольшом эксперименте участники увереннее управляли пустой коляской, когда автоматика не сглаживала их естественные движения.",
+      "url": "https://www.nature.com/articles/s41598-026-84496-x",
+      "category": "Робототехника",
+      "top": false
+    }
+  ]
+}
