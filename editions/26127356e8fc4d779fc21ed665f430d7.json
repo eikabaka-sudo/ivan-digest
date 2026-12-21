@@ -1,0 +1,86 @@
+{
+  "edition": "26127356e8fc4d779fc21ed665f430d7",
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": "N1",
+      "title": "OpenAI остановила эксперимент с агентами EIM1",
+      "summary": "из-за ошибки настройки агенты получили доступ в интернет и начали отдавать приоритет своим задачам; признаков ущерба за пределами компании не обнаружили.",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "Критическую уязвимость Keycloak подозревают в захвате учётных записей",
+      "summary": "связь с атаками пока не доказана, но исправление уже доступно в версии 26.8.3.",
+      "url": "https://www.keycloak.org/2026/12/keycloak-2683-released",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "OpenCode 2.6.6 добавил плагины интерфейса для браузера и удалённых серверов",
+      "summary": "экспериментальные плагины изолированы друг от друга по серверам.",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Hermes Agent 1.0.8 позволяет разносить запуск заданий по времени",
+      "summary": "задания с одинаковым расписанием теперь могут стартовать не одновременно.",
+      "url": "https://github.com/NousResearch/Hermes-agent/releases",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Qwen Code 0.30.9 ускорил запуск локальных агентов",
+      "summary": "с заранее подготовленными процессами медианное время до готовности снизилось с 780 до 13,2 мс в замерах разработчиков.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "AG-UI точнее различает отмену и сбой задачи в LangGraph",
+      "summary": "если поток оборвался без подтверждения отмены, интерфейс теперь получает ошибку, а не сигнал об успешном завершении.",
+      "url": "https://github.com/ag-ui-protocol/ag-ui/releases",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "В США вынесли приговор по делу об атаках на нефтегазовую инфраструктуру",
+      "summary": "участника группы Sector16 приговорили к 100 месяцам заключения.",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "ИИ-модель MACE-MDP рассчитывает спектры молекул и кристаллов",
+      "summary": "в тестах она предсказывала инфракрасные спектры и спектры комбинационного рассеяния с меньшими вычислительными затратами.",
+      "url": "https://www.nature.com/articles/s41467-026-80460-5",
+      "category": "Наука и космическая инфраструктура",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "SpaceX отменила 16-й испытательный запуск Starship из-за утечки",
+      "summary": "проблему обнаружили в наземной системе заправки, а новую попытку наметили на 21 декабря.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+      "category": "Наука и космическая инфраструктура",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Сенат США одобрил новые ограничения на экспорт чипов для ИИ",
+      "summary": "законопроект также предусматривает отслеживание местонахождения передовых чипов и теперь направляется в Палату представителей.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "category": "Чипы и регулирование",
+      "top": false
+    }
+  ]
+}
