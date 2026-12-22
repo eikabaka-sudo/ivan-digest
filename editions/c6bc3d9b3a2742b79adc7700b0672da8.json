@@ -1,0 +1,86 @@
+{
+  "edition": "c6bc3d9b3a2742b79adc7700b0672da8",
+  "date": "2026-12-22",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
+      "summary": "цены не изменились, а обе модели теперь создают редактируемые трёхмерные объекты, которые можно выгрузить в программы проектирования.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "Okta сообщила об атаках с ИИ-агентами на производителей чипов и СМИ",
+      "summary": "во всех успешных входах по паролю, которые изучила компания, многофакторная проверка не была обязательной.",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Earendil выпустила открытую платформу Pi Roam",
+      "summary": "команды могут совместно запускать долгие задачи ИИ-агентов и управлять ими удалённо.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "OpenAI предоставит избранным партнёрам доступ к GPT-Ada",
+      "summary": "среди первых участников программы Voyager названы AMD, Shopify и Epic Games.",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Предварительная версия терминального клиента OpenCode показывает работу вложенных агентов",
+      "summary": "новый режим сворачивает служебные сообщения в одну строку, не скрывая ход задачи.",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "В утечке Nestlé обнаружили более миллиона уникальных адресов электронной почты",
+      "summary": "в опубликованных данных также были имена, должности и телефоны сотрудников и партнёров.",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "category": "Кибербезопасность и приватность",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Proton запустила переводчик для текста, изображений и документов",
+      "summary": "материалы расшифровываются на сервере для перевода, но компания заявляет, что не хранит запросы и не использует их для обучения.",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "category": "Кибербезопасность и приватность",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Чип с вычислениями в памяти сократил энергозатраты на поиск данных для ИИ",
+      "summary": "в испытаниях он показал в 137 раз более высокую энергоэффективность, чем графический процессор, при сопоставимом качестве ответов.",
+      "url": "https://www.nature.com/articles/s41928-026-01763-5",
+      "category": "Наука, вычислительная техника и робототехника",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "Двурукий робот выполнил 30 из 37 операций по прививке сеянцев",
+      "summary": "исследователи проверили, как робот соединяет стебли, но не измеряли приживаемость растений.",
+      "url": "https://www.nature.com/articles/s41598-026-85078-7",
+      "category": "Наука, вычислительная техника и робототехника",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Нейросеть определяет смещение зеркал телескопа по изображению",
+      "summary": "пока метод проверили на компьютерной модели; следующий шаг — испытания на телескопе SELF.",
+      "url": "https://phys.org/news/2026-12-scientists-machine-technique-align-mirrors.html",
+      "category": "Наука, вычислительная техника и робототехника",
+      "top": false
+    }
+  ]
+}
