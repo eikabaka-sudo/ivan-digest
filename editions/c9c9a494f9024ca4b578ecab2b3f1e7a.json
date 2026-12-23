@@ -1,0 +1,86 @@
+{
+  "edition": "c9c9a494f9024ca4b578ecab2b3f1e7a",
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Apple выпустила iOS и iPadOS 27.3.1",
+      "summary": "обновления закрывают уязвимость резервного копирования, которую, по данным Apple, могли использовать в целевых атаках.",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "Vercel удалила около 9 100 вредоносных навыков для ИИ-агентов",
+      "summary": "они выдавали себя за популярные расширения и распространяли программы для кражи данных на Windows.",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Google DeepMind представила систему проверки действий ИИ-агентов",
+      "summary": "она проверяет команды до запуска, пропуская без задержек со стороны пользователя почти 99% действий во внутренних рабочих процессах Google.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "OpenCode 2.6.7 расширил режим доведения задач до проверенного результата",
+      "summary": "он доступен для большего числа моделей, а история сеанса теперь выгружается в Markdown из настольной и веб-версий.",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "ИИ-агент Devin вышел на iPhone и iPad",
+      "summary": "с телефона можно запустить облачную задачу, проверить изменения и принять их без компьютера.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "Sompo Japan уточнила масштаб возможной утечки",
+      "summary": "взлом подрядчика мог затронуть до 27,57 млн записей, но признаков публикации или использования данных страховщик пока не обнаружил.",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Робота для УЗИ щитовидной железы испытали на 301 участнике",
+      "summary": "под наблюдением специалистов он успешно выполнил 91,7% сканирований.",
+      "url": "https://www.nature.com/articles/s41551-026-01856-8",
+      "category": "ИИ для науки и медицины",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "ИИ-агент SimMOF автоматизировал моделирование пористых материалов",
+      "summary": "по текстовому запросу он планирует расчёты свойств металлоорганических каркасов, запускает их и объясняет результаты.",
+      "url": "https://www.nature.com/articles/s41467-026-80768-2",
+      "category": "ИИ для науки и медицины",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "Владелец Grammarly согласился выплатить от 3 до 3,5 млн долларов",
+      "summary": "так компания урегулирует иск из-за использования имён экспертов без их согласия в функции советов по тексту.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "category": "Технологический бизнес",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Waymo утроила число городов с беспилотными такси",
+      "summary": "по данным компании, сервис работает в 15 городах США и выполняет около 925 тысяч поездок в неделю.",
+      "url": "https://www.theverge.com/transportation/1061127/waymo-says-it-tripled-its-footprint-in-2026",
+      "category": "Технологический бизнес",
+      "top": false
+    }
+  ]
+}
