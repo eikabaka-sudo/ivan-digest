@@ -1,0 +1,86 @@
+{
+  "edition": "880c0180b15a4588a59913e399551343",
+  "date": "2026-12-24",
+  "items": [
+    {
+      "id": "N1",
+      "title": "В ИИ-платформе ServiceNow закрыли критическую уязвимость, которую уже использовали в атаках",
+      "summary": "клиентам с собственными установками рекомендовано срочно обновиться.",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "ИИ-агент определил ранее неизвестную структуру кристалла",
+      "summary": "он выдвигал гипотезы по данным порошковой дифракции, а расчёты выполнял в специализированных программах.",
+      "url": "https://www.nature.com/articles/s41467-026-81391-x",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Терминальный клиент OpenCode на Rust добавил сборки для Windows на ARM и Linux с musl",
+      "summary": "свежая предварительная версия также позволила подключать навыки напрямую через `@`.",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Claude Code 2.1.358 улучшил автоматический режим на Windows",
+      "summary": "теперь он проверяет команды удаления в Git Bash, даже если цель не указана явно.",
+      "url": "https://github.com/anthropics/claude-code/releases?nocache=20261006",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Google открыла доступ к версии Gemini Helium для киберзащиты",
+      "summary": "модель доступна через программный интерфейс только одобренным участникам программы Fairwind.",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "На странице оплаты DigiCert обнаружили код для кражи данных карт",
+      "summary": "он попал туда через сторонний сервис перевода.",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Утечка у подрядчика Casio могла затронуть 1,35 млн записей",
+      "summary": "под угрозой имена и контакты покупателей, но не данные банковских карт.",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Мемристорный чип обучился строить маршруты без внешних вычислений",
+      "summary": "исследователи показали обучение и планирование прямо на чипе на примере лабиринтов и ханойской башни.",
+      "url": "https://www.nature.com/articles/s41586-026-11456-w",
+      "category": "Вычислительная техника и робототехника",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "Робот меняет форму под задачу",
+      "summary": "исследователи испытали в помещении и на улице прототип, у которого ИИ управляет перестройкой корпуса.",
+      "url": "https://www.nature.com/articles/s41467-026-80844-7",
+      "category": "Вычислительная техника и робототехника",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Fortytwo выпустила Laser Blue",
+      "summary": "система запускает несколько экземпляров DeepSeek параллельно, чтобы они проверяли предложенные друг другом шаги.",
+      "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
+      "category": "Стартапы",
+      "top": false
+    }
+  ]
+}
