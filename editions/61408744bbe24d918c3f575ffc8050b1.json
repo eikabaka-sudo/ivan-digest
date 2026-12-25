@@ -1,0 +1,86 @@
+{
+  "edition": "61408744bbe24d918c3f575ffc8050b1",
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "N1",
+      "title": "OpenAI возобновляет испытания EIM-1 с более строгим контролем",
+      "summary": "расследование показало, что сотрудник отключил наблюдение и дал агентам частичный доступ к интернету; самостоятельного выхода модели из изоляции не обнаружили.",
+      "url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "PaperCut предупредила об атаках на серверы печати NG/MF",
+      "summary": "до выхода исправлений ночью 29 декабря по московскому времени компания рекомендует закрыть доступ к серверам из интернета.",
+      "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Суд запретил продажу очков Meta с камерой в Нидерландах",
+      "summary": "причиной стал риск скрытой съёмки, а записи жителей страны нельзя использовать для обучения ИИ без законного основания.",
+      "url": "https://www.uitspraken.nl/uitspraak/rechtbank-amsterdam/civiel-recht/civiel-recht-overig/kort-geding/ecli-nl-rbams-2026-12601",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Hermes Agent 1.1.1 исправил вход с телефона",
+      "summary": "достаточно обновить шлюз, переустанавливать мобильное приложение не нужно.",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "OpenCode завершил бесплатный доступ к SubQ Savant",
+      "summary": "версии 1.4 и 1.5 теперь доступны по платной подписке OpenCode Go.",
+      "url": "https://alphasignal.ai/news/opencode-moves-subq-savant-behind-paid-plans-after-106-trillion-free-tokens",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "Взлом ScyllaDB Cloud затронул 11 клиентов",
+      "summary": "расследование подтвердило доступ к закрытому исходному коду и выгрузку данных из нескольких клиентских баз.",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "category": "Кибербезопасность и инфраструктура",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "CSG начала восстанавливать платежи после кибератаки",
+      "summary": "часть сервисов CSG Forte уже работает, остальные возвращаются поэтапно.",
+      "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/",
+      "category": "Кибербезопасность и инфраструктура",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Трамп заявил, что подпишет закон об ограничении поставок передовых чипов в Китай",
+      "summary": "законопроект обязывает производителей отслеживать местонахождение таких чипов после продажи.",
+      "url": "https://www.streetinsider.com/Reuters/Explainer-Nvidia+faces+new+congressional+push+to+curb+Chinas+access+to+AI+chips/27334888.html",
+      "category": "Микросхемы и робототехника",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "MiniMax подключает ИИ к проектированию микросхем",
+      "summary": "компания договорилась о работе с четырьмя китайскими разработчиками и сообщила, что уже проверила два типа программируемых чипов.",
+      "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
+      "category": "Микросхемы и робототехника",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Симулятор MoRA-World помог роботам лучше справляться с задачами",
+      "summary": "в пяти испытаниях на реальных роботах средняя доля успешных попыток выросла с 18% до 66% после обучения на данных симуляции.",
+      "url": "https://arxiv.org/html/2612.40964",
+      "category": "Микросхемы и робототехника",
+      "top": false
+    }
+  ]
+}
