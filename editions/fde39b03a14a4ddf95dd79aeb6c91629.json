@@ -1,0 +1,78 @@
+{
+  "edition": "fde39b03a14a4ddf95dd79aeb6c91629",
+  "date": "2026-12-26",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Google обнаружила скрытый вредоносный код в Anacron",
+      "summary": "он затронул Ubuntu 26.10, Kali Linux и тестовые ветки Debian; стабильная Debian 13 не пострадала.",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "DeepSeek добавила поиск по изображениям",
+      "summary": "разработчики могут искать картинки по описанию или по другому изображению, в том числе по его фрагменту, по цене обычного текстового поиска.",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Amazon обсуждает подключение торговых ИИ-агентов Meta и OpenAI",
+      "summary": "по данным Financial Times, соглашений пока нет; у первого партнёра Instinct уже есть доступ к каталогу, но оплата остаётся на стороне Amazon.",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Яндекс раскрыл результаты телефонного агента Алисы",
+      "summary": "он выполнил 54,1% просьб при звонках в организации, если считать сброшенные вызовы неудачами.",
+      "url": "https://habr.com/ru/companies/yandex/articles/1123600/",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "vLLM 0.36.0 добавил поддержку Qwen4",
+      "summary": "модели с выборочной активацией параметров теперь можно запускать на ускорителях NVIDIA, AMD и Intel.",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "Авторы Qumus сообщили о новом результате роботизированной лаборатории",
+      "summary": "по обновлённой предварительной статье, ИИ сам предложил и выполнил эксперимент по изготовлению двухслойного транзистора.",
+      "url": "https://arxiv.org/abs/2605.18407",
+      "category": "Наука и робототехника",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Япония выбрала стартап Sakana AI для разработки моделей для роботов",
+      "summary": "до 2028 года команда планирует создать языковую модель для агентов и модель, предсказывающую поведение физических объектов.",
+      "url": "https://thenextweb.com/news/sakana-ai-nedo-self-improving-physical-ai",
+      "category": "Наука и робототехника",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Япония утвердила пятилетний план развития 17 отраслей",
+      "summary": "на полупроводники рассчитывают привлечь 39,4 трлн иен государственных и частных вложений.",
+      "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus",
+      "category": "Микросхемы и вычислительная инфраструктура",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "Маск оценил срок обучения новой Grok в 20 дней",
+      "summary": "по его словам, модель на 3,6 трлн параметров обучается на 220 тыс. ускорителей NVIDIA GB300; это оценка, а не итог завершённого обучения.",
+      "url": "https://www.ixbt.com/news/2026/12/26/20-dnei-vmesto-6-mesiacev-spacex-v-9-raz-uskorila-obucenie-moshhnoi-ii-modeli-grok-na-36-trln-parametrov.html",
+      "category": "Микросхемы и вычислительная инфраструктура",
+      "top": false
+    }
+  ]
+}
