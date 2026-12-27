@@ -1,0 +1,86 @@
+{
+  "edition": "49dfd2df02034f6aaf8877c05399756c",
+  "date": "2026-12-27",
+  "items": [
+    {
+      "id": "N1",
+      "title": "OpenAI описала облачный запуск агентов Codex",
+      "summary": "сервис сохраняет состояние между запусками, а код можно выполнять в изолированной среде OpenAI или на своих серверах.",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "Расследование раскрыло масштаб краж криптовалюты с помощью ИИ",
+      "summary": "на серверах северокорейской группировки нашли данные более 1400 пострадавших, а ФБР оценило сумму похищенного в более чем $400 млн.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Ant Group открыла веса Ling-3.3-flash",
+      "summary": "модель принимает текст, изображения и видео, а её контекст вмещает до миллиона токенов.",
+      "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "CrewAI 1.15.55 добавил поиск по смыслу в таблицах Excel",
+      "summary": "обновление также скрывает учётные данные в журналах работы агентов.",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Терминальный клиент OpenCode обновил поддержку локальных расширений",
+      "summary": "в десятой предварительной сборке клиент распознаёт пути через `~/` в общих настройках.",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "Hermes Agent научился учитывать назначение подключённых машин",
+      "summary": "тестовая сборка передаёт агенту сведения об оборудовании каждой машины и о том, для чего её используют.",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Obsidian опубликовал первый опрос сообщества",
+      "summary": "каждый пятый ответивший использует хранилище как память для агентов или базу знаний для языковых моделей.",
+      "url": "https://obsidian.md/2026/",
+      "category": "Личная база знаний",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "GPT-6.3 Astra помогла найти кандидата в экзопланеты",
+      "summary": "исследователь обнаружил периодическое падение яркости звезды в данных телескопа TESS, но существование планеты ещё предстоит подтвердить.",
+      "url": "https://www.notebookcheck.net/OpenAI-model-helps-a-researcher-discover-a-potential-exoplanet-in-its-star-s-habitable-zone.1488892.0.html",
+      "category": "Наука, робототехника и вычисления",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "OpenMOSS открыла веса модели для управления роботами",
+      "summary": "ETA-RL-27B обучали с подкреплением без человеческих демонстраций; в симуляциях модель справилась с 79% испытаний.",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+      "category": "Наука, робототехника и вычисления",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Qwen4 запустили на RTX 3090 без обычной операционной системы и CUDA",
+      "summary": "разработчик движка `llm.asm` сообщил о скорости около 300 токенов в секунду.",
+      "url": "https://www.ixbt.com/news/2026/12/27/geforce-rtx-3090-obognala-samu-sebia-v-26-raza-dlia-zapuska-alibaba-qwen4-35b-razrabotcik-otkazalsia-ot-windows-linux-i-cuda.html",
+      "category": "Наука, робототехника и вычисления",
+      "top": false
+    }
+  ]
+}
