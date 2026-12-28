@@ -1,0 +1,86 @@
+{
+  "edition": "e71afdf752df46d2a1a0b95de52dc4df",
+  "date": "2026-12-28",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Посторонний получил доступ к облачным средам Mistral Vibe",
+      "summary": "в затронутых средах могли находиться клиентский код и ключи доступа; что именно скопировали, неизвестно.",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "После сбоя в Claude могли пропасть файлы",
+      "summary": "Anthropic просит проверить файлы в веб-версии Claude Code и в Claude Cowork за 27 декабря с 13:40 до 14:30 мск.",
+      "url": "https://status.claude.com/history",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Вышел стабильный Hermes Agent 1.1.2",
+      "summary": "настольное приложение теперь позволяет сравнивать и восстанавливать версии файлов и проверять изменения памяти перед их сохранением.",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Google тестирует бесплатную публикацию приложений из агентов",
+      "summary": "среди заявленных инструментов Codex, Claude Code и OpenCode, но даты общего запуска пока нет.",
+      "url": "https://digialps.com/deploy-google-ai-studio-coding-agents/",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Google вводит новые ограничения в Gemini Carbon и Neon",
+      "summary": "модели начнут блокировать запросы на взлом распространённых схем шифрования, но сохранят помощь с аудитом и переходом на постквантовую защиту.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "Vodafone подтвердила утечку данных в Великобритании",
+      "summary": "инцидент затронул менее 25 тысяч клиентов; среди потенциально раскрытых данных — номера банковских счетов и часть реквизитов карт.",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "SK hynix начала серийное производство памяти HBM4E",
+      "summary": "первые восьмислойные модули для ускорителей ИИ вмещают 32 ГБ.",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "category": "Вычислительная техника, речь и робототехника",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Asahi Linux добавила аппаратную виртуализацию на всех Mac с чипами серии M3",
+      "summary": "необходимые исправления KVM уже включены в ядро проекта.",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "category": "Вычислительная техника, речь и робототехника",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "TinyASR от Telegram проверили на русской речи",
+      "summary": "на коротких записях модель без видеокарты обошла Whisper и GigaAM по скорости, но уступила обеим на длинной встрече.",
+      "url": "https://habr.com/ru/articles/1125866/",
+      "category": "Вычислительная техника, речь и робототехника",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "NAVER вложилась в стартап, обучающий роботов работать руками",
+      "summary": "OpenGraph Labs собирает на производстве данные о силе хвата и движениях пальцев с помощью перчаток с датчиками.",
+      "url": "https://en.sedaily.com/business/2026/12/27/naver-invests-in-tactile-data-startup-backed-by-nvidia",
+      "category": "Вычислительная техника, речь и робототехника",
+      "top": false
+    }
+  ]
+}
