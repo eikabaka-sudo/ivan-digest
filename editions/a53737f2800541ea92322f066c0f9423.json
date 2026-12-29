@@ -1,0 +1,86 @@
+{
+  "edition": "a53737f2800541ea92322f066c0f9423",
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Citrix подтвердила кражу данных из облачного сервиса управления устройствами",
+      "summary": "всем клиентам сервиса рекомендовано заменить настроенные в нём пароли, токены и сертификаты.",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "Codex Cloud показывает прототипы приложений для iPhone и iPad прямо в браузере",
+      "summary": "для предпросмотра Mac не нужен, но для сборки и установки по-прежнему требуется Xcode.",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Anthropic отключила сбор сведений об устройствах в Claude Desktop",
+      "summary": "тест охватил менее 10% пользователей личных тарифов в настольном приложении; компания заявила, что не читала чаты и документы и удаляет собранные данные.",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "Blackboard подтвердила, что отключила учебную платформу из-за взлома",
+      "summary": "компания уведомила пострадавшие учебные заведения, но не раскрыла их число и состав скомпрометированных данных.",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Pydantic AI 2.85.0 добавила поиск по прошлым запускам агента",
+      "summary": "агент может находить нужные сведения в журналах Logfire.",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+      "category": "ИИ-агенты и открытые модели",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "Вышла открытая модель MOBIUS-1 Flash",
+      "summary": "она классифицирует тексты и изображения, извлекает данные из документов и сообщает, насколько уверена в ответе.",
+      "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+      "category": "ИИ-агенты и открытые модели",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Sand.ai опубликовала веса MAGI-2",
+      "summary": "модель создаёт видео и синхронный звук за один проход, а для коммерческого использования нужна отдельная лицензия.",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "category": "ИИ-агенты и открытые модели",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "ИИ помог подобрать добавки для перовскитных солнечных элементов",
+      "summary": "все четыре проверенных вещества улучшили характеристики, а с лучшим лабораторный элемент достиг КПД 24,35%.",
+      "url": "https://pubs.acs.org/aelccp/article/doi/10.1021/acsenergylett.6c03381/5501444/Chemistry-Aware-AI-Identifies-Promising",
+      "category": "ИИ для науки",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "Claude самостоятельно подготовил образцы для криоэлектронной томографии",
+      "summary": "по данным препринта, за четыре запуска на двух приборах агент получил 50 неповреждённых тонких срезов.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776183v1",
+      "category": "ИИ для науки",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Robbyant привлекла 6 млрд юаней",
+      "summary": "основанная Ant Group компания направит средства на развитие моделей, которые помогают роботам ориентироваться и обращаться с предметами.",
+      "url": "https://www.streetinsider.com/Reuters/Ant+Group-founded+AI+firm+Robbyant%C2%A0raises+%24840+million+in+funding+round/27519840.html",
+      "category": "Стартапы и робототехника",
+      "top": false
+    }
+  ]
+}
