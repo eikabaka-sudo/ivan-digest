@@ -1,0 +1,86 @@
+{
+  "edition": "9ca6420631ed4e62a4b6a14c213917e5",
+  "date": "2026-12-30",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Google подтвердила кражу кода двух моделей Gemini 4",
+      "summary": "злоумышленник проник в тестовую среду, но компания не нашла признаков доступа к данным пользователей или материалам обучения.",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "Red Hat подтвердила отключение Ansible Galaxy после взлома",
+      "summary": "компания завершила все пользовательские сеансы, а исследователи рекомендуют проверить пакеты, скачанные с 7 декабря.",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "OpenCode 2.7.0 изменил загрузку веб-страниц",
+      "summary": "отдельный инструмент убрали, а сценарии теперь могут обращаться к разрешённым функциям самого OpenCode.",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "PaperCut выпустила срочные исправления после атак на серверы печати",
+      "summary": "администраторам NG и MF рекомендуют установить версию 26.0.8 или 25.0.15 и проверить серверы на признаки взлома.",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Hermes Agent перестал заново отправлять историю при каждом запросе к Codex",
+      "summary": "в тестовой сборке при входе через ChatGPT сохраняется одно соединение, по которому передаются только новые данные.",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "Tencent применила принципы Claude Code и Codex к управлению роботами",
+      "summary": "в двух симуляциях специализированная модель выполняла задачи на 30,7 процентного пункта чаще исходной.",
+      "url": "https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "Оптические чипы выполнили часть вычислений языковых моделей",
+      "summary": "исследователи NTT и японских университетов перенесли на световые схемы ключевые операции GPT-2 и OPT-125M.",
+      "url": "https://arxiv.org/abs/2612.45924v1",
+      "category": "Наука и вычислительная техника",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Языковая модель помогла проектировать фотонные устройства",
+      "summary": "с одной подсказкой система решила 85,4% контрольных задач за 100 симуляций против 62,5% у лучшего метода без подсказки за 1000; устройства не изготавливали.",
+      "url": "https://arxiv.org/html/2612.46612",
+      "category": "Наука и вычислительная техника",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "XPeng планирует начать серийное производство робота IRON в январе",
+      "summary": "первыми покупателями должны стать компании, но сроки поставок пока не названы.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "category": "Робототехника и стартапы",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Muka Robotics привлекла новый раунд инвестиций",
+      "summary": "стартап обучает модели на китайских чипах и, по словам основателей, уже адаптировал их более чем к десятку роботов.",
+      "url": "https://www.tao.media/muka-robotics-raises-new-funding-for-robot-foundation-models-trained-on-chinese-chips/",
+      "category": "Робототехника и стартапы",
+      "top": false
+    }
+  ]
+}
