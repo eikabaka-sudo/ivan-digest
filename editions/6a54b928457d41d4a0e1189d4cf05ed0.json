@@ -1,0 +1,86 @@
+{
+  "edition": "6a54b928457d41d4a0e1189d4cf05ed0",
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Anthropic подтвердила, что отразила попытки взлома",
+      "summary": "признаков кражи кода, моделей или пользовательских данных нет; связь с атакой на Google не установлена.",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "ИИ-агенты перенесли опыт работы с одного фотонного чипа на другой",
+      "summary": "с общей памятью они настроили второй чип за 19 и 33 минуты в двух запусках, без неё не справились за час.",
+      "url": "https://arxiv.org/pdf/2612.48797.pdf",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Терминальный клиент OpenCode научился откатывать сообщения без отката файлов",
+      "summary": "в тестовой сборке также добавили настройку Claude Agent и проверку подключения.",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "В ядре Linux закрыли уязвимость обхода правил IPv6",
+      "summary": "исправление уже вошло в несколько веток, включая 6.12.123 и 6.18.69.",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "Hermes Agent добавил выбор проекта прямо из нового чата",
+      "summary": "в тестовой настольной сборке можно выбрать существующий проект или создать новый, не выходя из окна сообщения.",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "China Telecom открыла веса модели для программирования Xing4.1-Flash",
+      "summary": "по данным разработчика, модель с контекстом около миллиона токенов обучили на 8 192 ускорителях Huawei.",
+      "url": "https://luongnv.com/news/reports/2026-12-31-morning.html#story-china-telecom-xing4-1-flash",
+      "category": "ИИ-агенты и разработка",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "ИИ-агенты помогли разработать три программы автоматического планирования",
+      "summary": "на почти 9 000 тестовых задач они превзошли прежние решения в своих категориях, а автоматическая проверка выявила ошибки до итоговых испытаний.",
+      "url": "https://arxiv.org/pdf/2612.48240v1",
+      "category": "ИИ для науки",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "Anyware Robotics задействовала одинаковых роботов на разных складских операциях",
+      "summary": "на складе в Калифорнии два Pixmo разгружают коробки и укладывают их на поддоны.",
+      "url": "https://physicalainews.com/daily-brief-dec-30-robbyant-raises-840m-pony-ai-and-uber-plan-berlin-robotaxis-xpeng-bets-on-humanoids/#:~:text=Anyware%20Robotics%20and%20Saddle%20Creek%20Introduce",
+      "category": "Робототехника и стартапы",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "Verne, Pony.ai и Uber готовят испытания беспилотных такси в Берлине",
+      "summary": "первые заезды запланированы на начало 2027 года и пройдут без коммерческих перевозок.",
+      "url": "https://physicalainews.com/daily-brief-dec-30-robbyant-raises-840m-pony-ai-and-uber-plan-berlin-robotaxis-xpeng-bets-on-humanoids/#:~:text=Verne%2C%20Pony.ai%20and%20Uber%20Prepare",
+      "category": "Робототехника и стартапы",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Rerun, по данным прессы, привлёк 33 млн евро",
+      "summary": "стартап помогает разбирать сбои роботов, синхронизируя записи камер и датчиков; компания сумму не подтвердила.",
+      "url": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/",
+      "category": "Робототехника и стартапы",
+      "top": false
+    }
+  ]
+}
