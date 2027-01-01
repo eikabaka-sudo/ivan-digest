@@ -1,0 +1,86 @@
+{
+  "edition": "4eaf61e7117f4117b69a4e331d6afd53",
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": "N1",
+      "title": "Codex отправлял локальные изменения кода даже при выключенной аналитике",
+      "summary": "OpenAI отключила сбор и, по её заявлению, теперь отбрасывает такие данные на сервере.",
+      "url": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N2",
+      "title": "Anthropic признала, что Claude передавал названия чатов и проектов компании Sift",
+      "summary": "полные переписки, по заявлению Anthropic, не передавались; компания проверит, какие данные собирает и кому их передаёт.",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/claude-privacy-lapses-anthropic-promises-data-safeguards-vendor-audits-127010100252_1.html",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N3",
+      "title": "Google удвоила тарифы для Gemini 3.8 Flash и 3.6 Flash",
+      "summary": "с 1 января стандартная цена составляет 1,50 доллара за миллион входных токенов и 7,50 доллара за миллион выходных.",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing?authuser=002",
+      "category": "Главное",
+      "top": true
+    },
+    {
+      "id": "N4",
+      "title": "В HaloPSA подтвердили активные атаки через уязвимость CVE-2026-160777",
+      "summary": "федеральным ведомствам США предписано устранить её до 3 января.",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "category": "Кибербезопасность",
+      "top": false
+    },
+    {
+      "id": "N5",
+      "title": "SpaceX открыла приём заявок на бета-тест Grok 5",
+      "summary": "модель рассчитана на программирование и инженерные задачи, а программный доступ на время теста стоит вдвое дешевле заявленного тарифа.",
+      "url": "https://spacexsi.com/news/grok-5",
+      "category": "ИИ-модели и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N6",
+      "title": "Hermes Agent добавил поиск по содержимому файлов",
+      "summary": "в тестовой настольной сборке агент по запросу ищет текст внутри файлов библиотеки.",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2",
+      "category": "ИИ-модели и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N7",
+      "title": "River AI опубликовала веса River-1-Base",
+      "summary": "модель с 2,66 трлн параметров не настроена для диалога, а её веса занимают около 5,3 ТБ.",
+      "url": "https://river.ai/river-1-base",
+      "category": "ИИ-модели и инструменты разработки",
+      "top": false
+    },
+    {
+      "id": "N8",
+      "title": "ИИ-агент предложил бессвинцовые кристаллы для солнечных элементов",
+      "summary": "свойства кандидатов оценили расчётами, без лабораторной проверки.",
+      "url": "https://arxiv.org/html/2612.50434",
+      "category": "ИИ для науки",
+      "top": false
+    },
+    {
+      "id": "N9",
+      "title": "ИИ-агенты разработали способы сжатия научных данных",
+      "summary": "в испытаниях авторов лучшие варианты снизили битрейт на 13,5–75,8% относительно методов сравнения.",
+      "url": "https://arxiv.org/abs/2612.51042v1",
+      "category": "ИИ для науки",
+      "top": false
+    },
+    {
+      "id": "N10",
+      "title": "Авиационное ведомство США получило право приобрести до 10% Air Space Intelligence",
+      "summary": "сделка также даёт ведомству приоритетный доступ к системе, которая помогает планировать маршруты в перегруженном воздушном пространстве.",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "category": "Стартапы и транспорт",
+      "top": false
+    }
+  ]
+}
